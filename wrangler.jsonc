@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "year-progress",
+  "compatibility_date": "2026-12-28",
+  // Static assets only: there is no Worker script (`main`).
+  "assets": {
+    "directory": "./dist",
+    // Unknown paths return a plain 404, never an HTML page.
+    "not_found_handling": "none",
+    "html_handling": "none"
+  }
+  // To use a custom domain on a zone you own:
+  // "routes": [{ "pattern": "<your-domain>", "custom_domain": true }]
+}
